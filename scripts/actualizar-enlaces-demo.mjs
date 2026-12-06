@@ -14,6 +14,12 @@ for (const [folder, path, title, description] of [
 ]) {
   const dir = new URL(folder + '/', root);
   const destination = base + path;
+  // Sólo destinos conocidos. Nunca aceptar una URL aportada por el visitante.
+  const vistas = folder === 'reservas' ? {
+    equipo: '/c/vibranio/mi-equipo', rivales: '/c/vibranio/partidos',
+    torneos: '/c/vibranio/torneos', ranking: '/c/vibranio/ranking',
+    terminos: '/terminos', privacidad: '/privacidad',
+  } : {};
   mkdirSync(dir, { recursive: true });
   writeFileSync(new URL('index.html', dir), `<!doctype html>
 <html lang="es-AR">
@@ -27,8 +33,13 @@ for (const [folder, path, title, description] of [
 <meta property="og:title" content="${title}">
 <meta property="og:description" content="${description} Demostración con datos de ejemplo y pagos simulados.">
 <meta property="og:type" content="website">
-<meta http-equiv="refresh" content="0;url=${destination}">
-<script>location.replace(${JSON.stringify(destination)});</script>
+<noscript><meta http-equiv="refresh" content="0;url=${destination}"></noscript>
+<script>
+const vistas = ${JSON.stringify(vistas)};
+const vista = new URLSearchParams(location.search).get('vista');
+const ruta = Object.hasOwn(vistas, vista) ? vistas[vista] : ${JSON.stringify(path)};
+location.replace(${JSON.stringify(base)} + ruta);
+</script>
 </head>
 <body>
 <h1>Vibranio · Club de Amigos</h1>

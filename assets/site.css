@@ -17,3 +17,25 @@ footer.closing{height:auto}
 footer.closing{--ink:#f3f5f8;--bg:#122b46}
 footer.closing h2,footer.closing .address{color:#f3f5f8}
 @media(max-width:380px){.wellbeing .mo-wh__text{font-size:46px}}
+.visit-details .hours{display:block;margin:24px 0}.visit-details .hours p{margin-top:12px}.visit-details .hours>span{font-size:14px}.visit-details .hours .note{font-size:14px}.visit-details>p+.btn{margin-top:20px}
+
+.gym-prices{margin:24px 0}.gym-prices h3{font-family:var(--font-display);font-size:22px;font-weight:500}.gym-prices dl{margin:12px 0}.gym-prices dl>div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid #bcc8ac}.gym-prices dt,.gym-prices dd{font-size:16px;margin:0}.gym-prices dd{white-space:nowrap;font-weight:600;font-variant-numeric:tabular-nums}.gym-prices small{display:block;font-size:14px;color:var(--muted)}
+
+@media(max-width:760px){main>section.hero:has(>.container){display:block}}
+
+/* Accesos de reserva visibles desde la primera pantalla. */
+.hero-address{font-size:14px;color:var(--muted);margin-bottom:12px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.hero-actions .btn{font-size:16px}
+.hero-actions .btn--secondary{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.hero-actions .btn--secondary:hover{background:var(--p-surface)}
+.booking-terms{font-size:14px;line-height:1.6;color:var(--muted);margin-top:10px;max-width:45ch}
+@media(max-width:600px){.hero-actions{flex-direction:column}.hero-actions .btn{width:100%}}
+
+/* El aviso de la demo y el encabezado ocupan su lugar, sin taparse. */
+body:has(> aside[aria-label="Demostración"]) .site-header{position:relative}
+body:has(> aside[aria-label="Demostración"]) main>section.hero{padding-top:0}
+
+/* Estos horarios son párrafos, no la tabla de horarios del sistema base. */
+.area-copy .hours{display:block}
+.area-copy .hours>p{margin-top:6px}

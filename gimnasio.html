@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es-AR" data-type="place" data-motion="full">
+<head><meta name="robots" content="noindex">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Turnos y planes · Vibra Gym</title>
+<meta name="description" content="Elegí tu plan de Vibra Gym, consultá los valores de diciembre y solicitá tu turno por WhatsApp. Av. Moreno 333, San Nicolás.">
+<meta name="theme-color" content="#f6ce19"><meta name="page-type" content="place"><meta name="page-kind" content="place"><meta name="site-kind" content="other">
+<meta property="og:title" content="Turnos y planes · Vibra Gym"><meta property="og:description" content="Planes desde $45.000. Solicitá tu horario preferido y coordiná con Vibra Gym por WhatsApp."><meta property="og:type" content="website"><meta property="og:image" content="https://barga-lucas.github.io/vibranio/assets/hero-gym.jpg"><meta property="og:url" content="https://barga-lucas.github.io/vibranio/gimnasio.html">
+<link rel="canonical" href="https://barga-lucas.github.io/vibranio/gimnasio.html"><link rel="icon" href="assets/vibragimsn.jpg"><link rel="stylesheet" href="assets/fonts.css"><link rel="stylesheet" href="assets/motion/motion.css"><link rel="stylesheet" href="assets/gimnasio.css">
+</head>
+<body><aside aria-label="Demostración" style="padding:10px 16px;background:#fff3c4;color:#302600;font:14px/1.5 system-ui;text-align:center">Propuesta de Canchero · Vista de demostración, no es el sitio oficial de Vibranio.</aside>
+<a class="skip" href="#solicitar">Ir a solicitar turno</a>
+<header class="gym-header"><div class="wrap"><a class="brand" href="index.html#gimnasio"><img src="assets/vibragimsn.jpg" width="48" height="48" alt=""><span>Vibra<span class="brand-gym">Gym</span></span></a><a class="back link" href="index.html">Volver a Vibranio</a></div></header>
+<main class="wrap gym-main">
+<div class="gym-intro"><p class="eyebrow">Gimnasio · San Nicolás</p><h1>Turnos de gimnasio en Vibra Gym.</h1><p>Elegí tu plan y contanos cuándo querés entrenar. <br>Confirmamos la disponibilidad por WhatsApp.</p></div>
+<div class="booking-layout">
+<aside class="plans" aria-labelledby="planes-title">
+<div class="gym-photo"><img src="assets/hero-gym.jpg" width="1200" height="800" alt="Entrenamiento en el gimnasio Vibra Gym" data-source="Vibra Gym" data-subject="gimnasio"></div>
+<div class="plans-body"><p class="eyebrow">Valores de diciembre · Pesos argentinos</p><h2 id="planes-title">Planes de entrenamiento</h2><dl class="price-list"><div><dt>8 clases</dt><dd>$45.000</dd></div><div><dt>12 clases</dt><dd>$50.000</dd></div><div><dt>24 clases</dt><dd>$55.000</dd></div><div class="community-price"><dt>Pase libre<small>Beneficio Comunidad VibraGym</small></dt><dd>$50.000</dd></div></dl><p class="fine">Consultá qué actividades incluye tu plan y las condiciones del beneficio.</p>
+<div class="visit"><h3>Horarios del gimnasio</h3><p>Lunes a viernes <strong>7 a 21 h</strong><br>Sábados <strong>9 a 13 h</strong></p><p>Av. Moreno 333 · San Nicolás</p><p>Instructores durante toda la franja horaria.</p></div></div>
+</aside>
+<section class="request" id="solicitar" aria-labelledby="solicitar-title"><p class="eyebrow">Solicitud de turno</p><h2 id="solicitar-title">Organizá tu próxima clase</h2><p class="form-intro">El día y la hora son una preferencia. El equipo del gimnasio te confirma el turno y el plan.</p>
+<noscript><p class="notice">Para solicitar tu turno, <a href="https://wa.me/5493364354009?text=Hola%20Vibra%20Gym%2C%20quiero%20solicitar%20un%20turno." target="_blank" rel="noopener noreferrer">escribinos por WhatsApp</a>.</p></noscript>
+<form id="gym-form" hidden>
+<div class="field"><label for="nombre">Nombre y apellido</label><input id="nombre" name="nombre" aria-describedby="nombre-error" autocomplete="name" maxlength="100" required><p class="field-error" id="nombre-error"></p></div>
+<div class="field"><label for="plan">Plan que te interesa</label><select id="plan" name="plan" required><option value="">Elegí un plan</option><option value="8">8 clases · $45.000</option><option value="12">12 clases · $50.000</option><option value="24">24 clases · $55.000</option><option value="comunidad">Pase libre Comunidad VibraGym · $50.000</option><option value="actual">Ya tengo un plan</option><option value="consulta">Quiero consultar antes de elegir</option></select></div>
+<div id="community-field" class="notice" hidden><label class="check"><input type="checkbox" id="comunidad" name="comunidad"><span>Soy parte de Comunidad VibraGym.</span></label><p>El gimnasio verifica las condiciones del beneficio al responder.</p></div>
+<div class="field"><label for="actividad">Actividad</label><select id="actividad" name="actividad" required><option value="">Elegí una actividad</option><option>Musculación</option><option>Funcional</option><option>Pole sport</option><option>Kickboxing</option><option>Quiero asesoramiento</option></select><p class="hint">Los días y horarios de cada disciplina se coordinan con el gimnasio.</p></div>
+<div class="form-row"><div class="field"><label for="fecha">Día preferido</label><input type="date" id="fecha" name="fecha" required aria-describedby="fecha-error"><p class="field-error" id="fecha-error" aria-live="polite"></p></div><div class="field"><label for="hora">Hora preferida</label><input type="time" id="hora" name="hora" min="07:00" max="20:59" required aria-describedby="hora-help hora-error"><p class="hint" id="hora-help">Elegí un día para ver el horario de apertura.</p><p class="field-error" id="hora-error" aria-live="polite"></p></div></div>
+<div class="field"><label for="nota">Consulta adicional <span>(opcional)</span></label><textarea id="nota" name="nota" rows="2" maxlength="500" placeholder="Por ejemplo, si es tu primera clase."></textarea></div>
+<p class="request-note">La solicitud no reserva un cupo ni genera un pago. Revisás los datos y enviás el mensaje al gimnasio.</p><button class="btn" type="submit">Preparar solicitud</button>
+</form>
+<div id="summary" class="summary" hidden tabindex="-1" aria-labelledby="summary-title"><h3 id="summary-title">Revisá tu solicitud</h3><pre id="summary-text"></pre><p>Falta enviarla: abrí WhatsApp y enviá el mensaje. El gimnasio te responde para confirmar.</p><a class="btn" id="whatsapp-send" target="_blank" rel="noopener noreferrer">Continuar en WhatsApp</a><button type="button" class="edit link" id="edit-request">Editar los datos</button></div>
+</section>
+</div>
+</main>
+<footer class="gym-footer"><div class="wrap"><span>Vibra Gym · Vibranio Club de Amigos</span><a class="link" href="https://wa.me/5493364354009" target="_blank" rel="noopener noreferrer">Consultar al gimnasio</a><a class="link" href="https://www.instagram.com/vibragimsn/" target="_blank" rel="noopener noreferrer">Instagram de Vibra Gym</a></div></footer>
+<script type="module" src="assets/gimnasio.js"></script><script type="module" src="assets/motion/motion.js"></script>
+</body></html>
