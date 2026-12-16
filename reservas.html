@@ -89,7 +89,7 @@ main.reserva-wrap>section.solicitud{padding:20px}
 <section class="reserva-hero" style="height:auto;min-height:0" aria-labelledby="reserva-titulo">
 <div>
 <p class="eyebrow">Fútbol · San Nicolás</p>
-<h1 id="reserva-titulo">Reservá tu cancha.</h1>
+<h1 id="reserva-titulo" data-reservas-titulo>Consultá tu turno.</h1>
 <p>Cancha descubierta de fútbol 5 y cancha techada de fútbol 6. Turnos de 60 minutos, todos los días de 9 a 00 h.</p>
 <p class="demo-badge" role="status" data-canchero-estado>Solicitud por WhatsApp · sujeta a confirmación</p>
 </div>
@@ -100,7 +100,7 @@ main.reserva-wrap>section.solicitud{padding:20px}
 
 <section class="incluye canchero-accesos" data-canchero-conectado hidden aria-labelledby="canchero-titulo">
 <h2 id="canchero-titulo">Jugá con tu equipo.</h2>
-<p>Elegí un turno disponible o dividí el pago entre los jugadores. El comprobante permite seguir el pago, agendar el partido y gestionar una cancelación según las condiciones del complejo.</p>
+<p data-canchero-solo-reservas>Elegí un turno disponible o dividí el pago entre los jugadores. El comprobante permite seguir el pago, agendar el partido y gestionar una cancelación según las condiciones del complejo.</p>
 <nav class="acciones" aria-label="Reservas con Canchero">
 <a class="btn btn--primary" data-canchero="reservas">Ver turnos y reservar</a>
 <a class="btn" data-canchero="vaquita">Reservar con vaquita</a>
@@ -109,7 +109,7 @@ main.reserva-wrap>section.solicitud{padding:20px}
 <a data-canchero="equipo">Mi equipo</a><a data-canchero="rivales">Buscar rival</a>
 <a data-canchero="torneos">Torneos</a><a data-canchero="ranking">Ranking</a>
 </nav>
-<p class="nota">Si un turno está ocupado, podés anotarte en su lista de espera desde la agenda. Los equipos y torneos aparecen a medida que se crean.</p>
+<p class="nota" data-canchero-solo-reservas>Si un turno está ocupado, podés anotarte en su lista de espera desde la agenda. Los equipos y torneos aparecen a medida que se crean.</p>
 <p class="nota"><a data-canchero="panel">Ingresar al panel del complejo</a> · Acceso para dueños y empleados.</p>
 </section>
 
@@ -130,7 +130,7 @@ main.reserva-wrap>section.solicitud{padding:20px}
 
 <section data-canchero-solicitud class="solicitud" id="solicitud" style="height:auto;min-height:0" aria-labelledby="solicitud-title">
 <p class="eyebrow">Solicitud de turno</p>
-<h2 id="solicitud-title">Armá tu reserva</h2>
+<h2 id="solicitud-title">Prepará tu solicitud</h2>
 <p class="solicitud-intro">Elegí cancha, día y horario preferido. Te mostramos el total y la seña del 30 %, y preparamos el mensaje para enviar al complejo. El turno queda sujeto a confirmación.</p>
 <noscript><p class="aviso-demo">Para coordinar un turno, <a href="https://wa.me/5493364575892?text=Hola%20Vibranio%2C%20quiero%20reservar%20una%20cancha." target="_blank" rel="noopener noreferrer">escribinos por WhatsApp</a> con la cancha, el día y el horario que preferís.</p></noscript>
 <form id="reserva-form" hidden>

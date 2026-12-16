@@ -41,6 +41,12 @@ async function conectar() {
       enlace.rel = 'noopener noreferrer';
     }
     for (const zona of document.querySelectorAll('[data-gimnasio-online]')) zona.hidden = false;
+    for (const zona of document.querySelectorAll('[data-gimnasio-solicitud]')) zona.hidden = true;
+    for (const aviso of document.querySelectorAll('[data-gimnasio-intro]')) aviso.textContent = 'Consultá las clases disponibles y gestioná tus reservas desde la agenda del gimnasio.';
+    for (const acceso of document.querySelectorAll('[data-gimnasio-salto]')) {
+      acceso.href = '#agenda-online';
+      acceso.textContent = 'Ir a la agenda del gimnasio';
+    }
     for (const aviso of document.querySelectorAll('[data-gimnasio-estado]')) aviso.textContent = datos.pagos === 'simulado'
       ? 'Agenda de demostración: clases y abonos de prueba. No se reserva un lugar real.'
       : 'Ingresá con tu cuenta de alumno para reservar clases y consultar tu abono.';
@@ -53,6 +59,7 @@ async function conectar() {
     enlace.rel = 'noopener noreferrer';
   }
   if (datos.reservasHabilitadas) {
+    for (const titulo of document.querySelectorAll('[data-reservas-titulo]')) titulo.textContent = datos.pagos === 'simulado' ? 'Probá la reserva de cancha.' : 'Reservá tu cancha.';
     const reservas = new URL(datos.enlaces.reservas);
     reservas.hash = '';
     for (const enlace of document.querySelectorAll('[data-reservas-url]')) {
@@ -62,6 +69,7 @@ async function conectar() {
     }
   }
   for (const zona of document.querySelectorAll('[data-canchero-conectado]')) zona.hidden = false;
+  for (const zona of document.querySelectorAll('[data-canchero-solo-reservas]')) zona.hidden = !datos.reservasHabilitadas;
   for (const zona of document.querySelectorAll('[data-canchero-sin-conexion]')) zona.hidden = true;
   for (const aviso of document.querySelectorAll('[data-canchero-estado]')) {
     aviso.textContent = datos.pagos === 'simulado'
