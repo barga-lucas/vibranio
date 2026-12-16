@@ -8,7 +8,7 @@ export function validarConexion(datos, origen = location.origin) {
     reservas: '/c/vibranio#turnos', vaquita: '/c/vibranio?vaquita=1#turnos',
     comunidad: '/c/vibranio#comunidad', equipo: '/c/vibranio/mi-equipo',
     rivales: '/c/vibranio/partidos', torneos: '/c/vibranio/torneos',
-    ranking: '/c/vibranio/ranking', panel: '/panel',
+    ranking: '/c/vibranio/ranking', panel: '/panel', gimnasio: '/c/vibranio/gimnasio',
   };
   let servidor;
   for (const [nombre, ruta] of Object.entries(rutas)) {
@@ -22,6 +22,7 @@ export function validarConexion(datos, origen = location.origin) {
     enlaces[nombre] = url.href;
   }
   if (!enlaces.reservas || !enlaces.vaquita || !enlaces.panel) return null;
+  if (datos.gimnasioHabilitado === true && !enlaces.gimnasio) return null;
   return { ...datos, enlaces };
 }
 
@@ -33,6 +34,17 @@ async function conectar() {
     datos = validarConexion(await respuesta.json());
   } catch { return; }
   if (!datos) return;
+  if (datos.gimnasioHabilitado === true && datos.enlaces.gimnasio) {
+    for (const enlace of document.querySelectorAll('[data-gimnasio-url]')) {
+      enlace.href = datos.enlaces.gimnasio;
+      enlace.target = '_blank';
+      enlace.rel = 'noopener noreferrer';
+    }
+    for (const zona of document.querySelectorAll('[data-gimnasio-online]')) zona.hidden = false;
+    for (const aviso of document.querySelectorAll('[data-gimnasio-estado]')) aviso.textContent = datos.pagos === 'simulado'
+      ? 'Agenda de demostración: clases y abonos de prueba. No se reserva un lugar real.'
+      : 'Ingresá con tu cuenta de alumno para reservar clases y consultar tu abono.';
+  }
   for (const enlace of document.querySelectorAll('[data-canchero]')) {
     const destino = datos.enlaces[enlace.dataset.canchero];
     if (!destino) { enlace.hidden = true; continue; }
