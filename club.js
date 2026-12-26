@@ -295,6 +295,7 @@ if (C.gym) {
     reponer(cs, foco, [tiraDias(sf, Z, salud), el("div", { class: "ops dos", role: "group", "aria-label": "Momento del día" }, ["Mañana", "Tarde"].map((t, i) => el("button", { class: "op", type: "button", "aria-pressed": String(i === Z.m), disabled: Z.f === HOY.iso && !i && HOY.min > 660, onclick: () => { Z.m = i; salud(".op[aria-pressed=true]"); } }, t))),
       el("label", { for: "s-que", class: "sr" }, "Qué te gustaría hacerte (opcional)"), el("input", { id: "s-que", maxlength: "80", autocomplete: "off", placeholder: "Qué te gustaría hacerte (opcional)", value: q, oninput: ir_ }), el("a", { class: "bt ancho", id: "s-ir", target: "_blank", rel: "noopener" }, "Pedir turno por WhatsApp"), el("p", { class: "fina" }, `${s.n} te confirma el horario y el valor.`)]); ir_(); };
   salud();
+  $$("[data-que]").forEach((a) => a.addEventListener("click", () => { const q = $("#s-que"); q.value = a.dataset.que; salud(); }));
 }
 
 // ---------- abierto ahora ----------

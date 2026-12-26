@@ -97,3 +97,5 @@ h1,h2,h3{word-spacing:.1em}header nav a{text-shadow:0 0 8px #000,0 1px 3px #000}
 .convite.pedido{grid-template-columns:minmax(0,1fr)}.convite.pedido .bandeja .dib+.dib{margin-left:0}.convite.pedido .enl{grid-column:1}.convite.pedido p{margin-top:6px}
 @media(max-width:560px){.sumar{font-size:14px;letter-spacing:-.02em}}
 .chica a{display:inline-flex;align-items:center}
+.lema{margin:-10px 0 0;max-width:38ch}
+.tratos>div{columns:2;column-gap:16px;margin-top:36px}.tratos article{break-inside:avoid;margin-bottom:16px;padding:clamp(18px,2vw,30px);border-radius:22px;background:var(--panel)}.tratos li:last-child a{border:0}.tratos h3{margin:0;font-size:26px;line-height:1.15;letter-spacing:-.035em}.tratos p{margin:8px 0 0;max-width:46ch;color:var(--suave)}.tratos ul{margin:14px 0 0;padding:0;list-style:none}.tratos li a{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:54px;border-bottom:1px solid var(--linea);color:inherit;text-decoration:none}.tratos li b{flex:none;font-size:20px;color:var(--acento)}.tratos .bt{margin-top:16px}@media(max-width:760px){.tratos>div{columns:1}}
